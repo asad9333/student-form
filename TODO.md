@@ -1,15 +1,18 @@
-# Task Progress: PHP Form with Validation
+# Ecommerce Website Task Progress
 
 ## Current Status
 ```
-- [x] Analyzed existing student management app
-- [x] Created detailed implementation plan  
-- [x] Got user approval with feedback
+- [x] 1. Rewrite index.php as full ecommerce site (products, cart, checkout, admin)
+- [x] 2. Test locally via XAMPP (http://localhost/Task/)
+- [x] 3. Initialize Git repository
+- [x] 4. Create blackboxai/ecommerce-website branch
+- [ ] 5. Commit and push to GitHub
+```
 
-## Implementation Steps
-- [x] 1. Add JavaScript validation + age/image form fields
-- [x] 2. PHP backend: image upload handling + session updates  
-- [x] 3. Update table: display images + edit image support
-- [x] 4. Create uploads/ directory
-- [x] 5. Test all validations locally
-- [ ] 6. GitHub: init "student-form-validation" repo + push
+## Implementation Details
+- Single PHP file (like current structure)
+- Session-based cart/orders
+- Product images in uploads/
+- Responsive design with current aesthetic
+- Categories: Electronics, Clothing, Books
+- Admin: Add/Edit products, view orders
